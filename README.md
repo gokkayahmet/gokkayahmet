@@ -2,9 +2,9 @@ Ahmet Mahmut Gökkaya
 
 Quantitative Researcher & Financial Engineer
 
-Founder of CensoredQuant — İstanbul, Türkiye
+İstanbul, Türkiye
 
-YouTube · LinkedIn · GitHub
+YouTube · LinkedIn 
 
 About
 
@@ -28,4 +28,3 @@ Research & Market Cockpit: Interactive web terminal featuring Global & Türkiye 
 
 YouTube Channel: Video lectures on option spread strategies (Bull, Bear, Butterfly, Calendar, Diagonal & Box Spreads), payoff equations, and quantitative finance concepts.
 
-GitHub Activity
